@@ -1,0 +1,17 @@
+{
+  "name": "phishguard",
+  "version": "1.0.0",
+  "description": "PhishGuard - Microsoft Azure AI scam detection agent",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PhishGuard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="brand-row">
+        <div class="shield-logo" aria-hidden="true">
+          <!-- Simple shield SVG for PhishGuard -->
+          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+            <path d="M12 2l7 3v5c0 5-3.5 9.7-7 12-3.5-2.3-7-7-7-12V5l7-3z" fill="#0078D4"/>
+            <path d="M9.5 11.5l2 2 4-4" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1>PhishGuard</h1>
+          <p class="lead">A Microsoft Azure AI scam detection dashboard for students, graduates, and employees worldwide.</p>
+        </div>
+      </div>
+      <div class="powered">
+        <span class="azure-badge">Offline demo mode • works without API keys</span>
+        <span class="azure-badge">
+          <!-- Azure diamond mark -->
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 2l7 10-7 10-7-10 7-10z" fill="#0078D4"/>
+            <path d="M12 6l4 6-4 6-4-6 4-6z" fill="#fff" opacity="0.2"/>
+          </svg>
+          Powered by Azure OpenAI
+        </span>
+      </div>
+    </header>
+
+    <label for="messageInput" class="sr-only">Message</label>
+    <textarea id="messageInput" placeholder="Paste suspicious message text here..."></textarea>
+
+    <div class="controls">
+      <button id="analyzeBtn">Analyze</button>
+      <button id="clearBtn" class="secondary">Clear</button>
+    </div>
+
+    <section class="dashboard">
+      <div class="dashboard-card stats-card">
+        <h2>Analysis dashboard</h2>
+        <div class="metrics">
+          <div><strong id="totalCount">0</strong><span>Total analyzed</span></div>
+          <div><strong id="safeCount">0</strong><span>Safe</span></div>
+          <div><strong id="riskyCount">0</strong><span>Risky</span></div>
+        </div>
+        <canvas id="statsChart"></canvas>
+      </div>
+    </section>
+
+    <section class="examples">
+      <h2>Scam examples</h2>
+      <ul>
+        <li>Fake job offers from unknown recruiters</li>
+        <li>Fake interview links that request payment or login</li>
+        <li>Winning money scams asking for fees or personal data</li>
+        <li>Fake training fee requests before onboarding</li>
+        <li>Phishing emails posing as banks, universities, or employers</li>
+        <li>Fraudulent payment requests from impostor vendors or recruiters</li>
+      </ul>
+    </section>
+
+    <div id="result" class="sr-only" aria-live="polite"></div>
+
+    <section class="results-grid" id="resultsGrid" aria-label="Scan results"></section>
+
+    <footer class="notes">Grounded by Foundry IQ for more accurate scam detection.</footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

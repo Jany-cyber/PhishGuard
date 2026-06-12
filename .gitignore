@@ -1,0 +1,13 @@
+# Environment secrets
+.env
+config.js
+
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+package-lock.json
+
+# Editor directories
+.vscode/
